@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Text</title>
+</head>
+<body>
+    <h1>Random Insipiration Generator</h1>
+    <form>
+        <input type="button" value="show Random Text" onclick="showRandomText()">
+    </form>
+    
+    <p id="display-area"></p>
+
+    <script>
+        const text = [
+  "Hello!",
+  "Keep going!",
+  "You’re doing great!",
+  "Randomness is fun!",
+  "Believe in yourself!",
+  "Dream big, work hard!",
+  "Stay positive!",
+  "You are unstoppable!",
+  "Success is built daily.",
+  "Push through challenges!",
+  "Small steps matter.",
+  "Make today amazing!",
+  "Your effort counts!",
+  "Be fearless!",
+  "Great things take time."
+];
+
+        
+        function showRandomText() {
+
+            const randomIndex = Math.floor(Math.random() * text.length);
+
+            const randomText = text[randomIndex];
+
+            document.getElementById("display-area").textContent = randomText;
+        }
+
+    </script>
+</body>
+</html>
